@@ -1,0 +1,6 @@
+langchain
+langchain-groq
+langchain-community
+langchain-huggingface
+faiss-cpu
+python-dotenv
